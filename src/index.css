@@ -1,0 +1,22 @@
+/* Gilroy */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-SemiBold.ttf") format("truetype");
+}
+
+/* Mulish */
+@font-face {
+  font-family: "Mulish";
+  src: url("./assets/fonts/Mulish-Regular.ttf") format("truetype");
+}
+
+@import "tailwindcss";
+
+@theme {
+  --font-gilroy: "Gilroy", sans-serif;
+  --font-mulish: "Mulish", sans-serif;
+}
+
+body {
+  font-family: "Mulish", sans-serif;
+}
